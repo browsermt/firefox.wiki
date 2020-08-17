@@ -3,5 +3,11 @@
 ## [How to enable the translation UI in Firefox](https://www.zdnet.com/article/firefox-to-get-page-translation-feature-like-chrome/)
    - go to about:config in the URL field
    - set browser.translation.ui.show to true
+   - set browser.translation.detectLanguage  to true
 
 ## Build Instructions
+Follow these: https://firefox-source-docs.mozilla.org/setup/linux_build.html
+
+Personally, I had to disable sandboxing when compiling, because of some access violation. This was done by adding `ac_add_options --disable-sandbox` to the compilation config.
+
+I also had to change some `size_t` to `std::size_t` to make my newer compiler happy.
