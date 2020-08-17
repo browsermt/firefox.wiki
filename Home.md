@@ -11,3 +11,6 @@ Follow these: https://firefox-source-docs.mozilla.org/setup/linux_build.html
 Personally, I had to disable sandboxing when compiling, because of some access violation. This was done by adding `ac_add_options --disable-sandbox` to the compilation config.
 
 I also had to change some `size_t` to `std::size_t` to make my newer compiler happy.
+
+## MTS Port
+Firefox uses `8787` for inbound and `8788` for outbound. For reference: https://github.com/browsermt/firefox/blob/523446b472606115abde1f8461db39964e878a31/browser/components/translation/BergamotTranslator.jsm#L33
