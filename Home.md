@@ -3,7 +3,7 @@
 ## [How to enable the translation UI in Firefox](https://www.zdnet.com/article/firefox-to-get-page-translation-feature-like-chrome/)
    - go to about:config in the URL field
    - set browser.translation.ui.show to true
-   - set browser.translation.detectLanguage and browser.translation.detectLanguage  to true
+   - set browser.translation.detectLanguage to true
 
 ## Build Instructions
 Follow these: https://firefox-source-docs.mozilla.org/setup/linux_build.html
